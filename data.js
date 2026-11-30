@@ -474,8 +474,9 @@ const LINKS_REAL = [
    posts:["2026-11-10"], videos:[],
    clicks:[], byChannel:null, signups:null},
   // 2026-11-30부터 부동산이지는 vo.la 대신 가입 페이지 직접 링크(utm). 클릭·가입 수는 vo.la가 아니라 부동산이지 쪽(개발팀) 집계로 받아야 함
+  // 형식: https://bdseasy.com/sign-up?utm_source=유입타입&utm_campaign=영상·글번호(선택)  유입타입 = youtube / blog / association / neobacademy / search / referral / etc
   {name:"부동산이지 회원가입", site:"부동산이지", goal:"회원가입", color:"#f59e0b",
-   short:"https://bdseasy.com/sign-up?utm_source", since:"2026-11-30", oldShort:"https://vo.la/6Dx1tVr (~11/29), https://bit.ly/4AqfPop (11/10)",
+   short:"https://bdseasy.com/sign-up?utm_source=youtube", since:"2026-11-30", oldShort:"https://vo.la/6Dx1tVr (~11/29), https://bit.ly/4AqfPop (11/10)",
    dest:"https://bdseasy.com/sign-up",
    posts:["2026-11-10"], videos:[],
    clicks:[], byChannel:null, signups:null},
