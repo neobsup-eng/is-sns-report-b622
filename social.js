@@ -64,6 +64,12 @@ const SOCIAL = {
     335,
     152,
     150
+   ],
+   [
+    "2026-11-30",
+    352,
+    152,
+    151
    ]
   ],
   "daily": [
@@ -169,7 +175,7 @@ const SOCIAL = {
     6,
     0,
     0,
-    1
+    null
    ],
    [
     "2026-11-01",
@@ -374,40 +380,68 @@ const SOCIAL = {
    [
     "2026-11-26",
     1372,
-    1606,
+    1607,
     9,
     14,
-    0
+    2
    ],
    [
     "2026-11-27",
-    837,
-    928,
-    10,
-    15,
-    null
+    1299,
+    1425,
+    12,
+    17,
+    9
+   ],
+   [
+    "2026-11-28",
+    2190,
+    2615,
+    27,
+    31,
+    0
+   ],
+   [
+    "2026-11-29",
+    1666,
+    1970,
+    17,
+    17,
+    0
    ]
   ],
   "posts": [
+   {
+    "date": "2026-11-30 14:54",
+    "type": "릴스",
+    "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋",
+    "url": "https://www.instagram.com/reel/DgWsn8bAVB4/",
+    "views": 246,
+    "reach": 211,
+    "likes": 0,
+    "comments": 0,
+    "saved": 1,
+    "shares": 0
+   },
    {
     "date": "2026-11-28 15:14",
     "type": "릴스",
     "title": "종부세 모르면 수백만 원 손해 봅니다 🚨",
     "url": "https://www.instagram.com/reel/DgRlbUegNba/",
-    "views": 132,
-    "reach": 5,
-    "likes": 2,
-    "comments": 2,
-    "saved": 0,
-    "shares": 0
+    "views": 2732,
+    "reach": 2298,
+    "likes": 10,
+    "comments": 4,
+    "saved": 12,
+    "shares": 5
    },
    {
     "date": "2026-11-25 17:36",
     "type": "릴스",
     "title": "💸10억 아파트로 갈아타면 내 돈 6억. 한 달 이자는 얼마일까?💸",
     "url": "https://www.instagram.com/reel/DgKHXcxAlFE/",
-    "views": 1926,
-    "reach": 1617,
+    "views": 1948,
+    "reach": 1630,
     "likes": 8,
     "comments": 0,
     "saved": 7,
@@ -418,8 +452,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "💰10억 아파트를 생애최초로 사면 내 돈 4억. 한 달 이자는 얼마일까?💰",
     "url": "https://www.instagram.com/reel/DgHkxXngnQg/",
-    "views": 1587,
-    "reach": 1290,
+    "views": 1602,
+    "reach": 1295,
     "likes": 6,
     "comments": 0,
     "saved": 3,
@@ -430,20 +464,20 @@ const SOCIAL = {
     "type": "릴스",
     "title": "🚨 내년 1월부터 대출, 지금처럼 안 나옵니다",
     "url": "https://www.instagram.com/reel/DgE-7BJgYU4/",
-    "views": 38150,
-    "reach": 34439,
-    "likes": 70,
-    "comments": 54,
-    "saved": 57,
-    "shares": 96
+    "views": 40262,
+    "reach": 36328,
+    "likes": 74,
+    "comments": 58,
+    "saved": 58,
+    "shares": 98
    },
    {
     "date": "2026-11-19 18:22",
     "type": "릴스",
     "title": "AI 쓰는데 계약은 그대로라면?",
     "url": "https://www.instagram.com/reel/Df6v2kggJnI/",
-    "views": 98,
-    "reach": 69,
+    "views": 101,
+    "reach": 70,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -634,8 +668,8 @@ const SOCIAL = {
     "type": "릴스",
     "title": "매번 신규 고객만 찾고 계신가요?",
     "url": "https://www.instagram.com/reel/DdeGnslkS-v/",
-    "views": 216,
-    "reach": 175,
+    "views": 217,
+    "reach": 176,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -736,21 +770,9 @@ const SOCIAL = {
     "comments": 0,
     "saved": 0,
     "shares": 0
-   },
-   {
-    "date": "2026-09-04 17:05",
-    "type": "사진",
-    "title": "오늘은 협회에서",
-    "url": "https://www.instagram.com/p/Dc26rKwRvAC/",
-    "views": 181,
-    "reach": 103,
-    "likes": 15,
-    "comments": 0,
-    "saved": 0,
-    "shares": 0
    }
   ],
-  "updated": "2026-11-28 15:50"
+  "updated": "2026-11-30 17:01"
  },
  "tt": {
   "account": "neob_officail",
@@ -816,9 +838,26 @@ const SOCIAL = {
     11,
     91,
     66
+   ],
+   [
+    "2026-11-30",
+    11,
+    91,
+    67
    ]
   ],
   "videos": [
+   {
+    "id": "7713839226336447765",
+    "date": "2026-11-30 14:55",
+    "title": "계약하고 나서 후회하기 싫으면, 도장 찍기 전에 이거 먼저 하세요 ✋ 계약서 사진 한 장이면 돼요 📸 ✔️ …",
+    "url": "https://www.tiktok.com/@neob_official/video/7713839226336447765",
+    "views": 41,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": null
+   },
    {
     "id": "7712319379353980181",
     "date": "2026-11-26 12:38",
@@ -846,7 +885,7 @@ const SOCIAL = {
     "date": "2026-11-24 18:04",
     "title": "💸10억 아파트로 갈아타면 내 돈 6억. 한 달 이자는 얼마일까?💸 집값 5억부터 15억까지, 갈아타기로 살…",
     "url": "https://www.tiktok.com/@neob_official/video/7711661417665023252",
-    "views": 1235,
+    "views": 1271,
     "likes": 4,
     "comments": 0,
     "shares": 0,
@@ -857,7 +896,7 @@ const SOCIAL = {
     "date": "2026-11-24 17:57",
     "title": "💰10억 아파트를 생애최초로 사면 내 돈 4억. 한 달 이자는 얼마일까?💰 집값 5억부터 15억까지, 생애최…",
     "url": "https://www.tiktok.com/@neob_official/video/7711659602437328148",
-    "views": 2773,
+    "views": 3011,
     "likes": 11,
     "comments": 0,
     "shares": 3,
@@ -879,7 +918,7 @@ const SOCIAL = {
     "date": "2026-11-19 18:30",
     "title": "11/19 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7709433343632248116",
-    "views": 120,
+    "views": 121,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -890,7 +929,7 @@ const SOCIAL = {
     "date": "2026-11-18 18:30",
     "title": "11/18 18:30 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7709432560618687796",
-    "views": 120,
+    "views": 121,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -901,7 +940,7 @@ const SOCIAL = {
     "date": "2026-11-10 18:45",
     "title": "11/10 18:45 영상",
     "url": "https://www.tiktok.com/@neob_official/video/7706471074585709830",
-    "views": 146,
+    "views": 147,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -1467,22 +1506,11 @@ const SOCIAL = {
     "comments": 0,
     "shares": 0,
     "saves": null
-   },
-   {
-    "id": "7668250511262371093",
-    "date": "2026-08-02 18:30",
-    "title": "공인중개사가 동네북이 된 이유 ⭐ 대한민국 1등 부동산 중개실무 교육 네오비 ✅ 네오비 교육에 대해 궁금하다…",
-    "url": "https://www.tiktok.com/@neob_official/video/7668250511262371093",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "saves": null
    }
   ],
-  "updated": "2026-11-28 15:51",
+  "updated": "2026-11-30 17:01",
   "source": "공식 통계",
-  "videosChecked": "2026-11-28 15:51"
+  "videosChecked": "2026-11-30 17:01"
  },
  "yt": {
   "daily": {
