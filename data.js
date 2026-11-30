@@ -473,9 +473,10 @@ const LINKS_REAL = [
    dest:"https://www.neobacademy.com/course/course_view.jsp?id=207899&cid=113810",
    posts:["2026-11-10"], videos:[],
    clicks:[], byChannel:null, signups:null},
-  {name:"부동산이지 홈페이지", site:"부동산이지", goal:"회원가입", color:"#f59e0b",
-   short:"https://vo.la/6Dx1tVr", oldShort:"https://bit.ly/4AqfPop",
-   dest:"https://bdseasy.com/",
+  // 2026-11-30부터 부동산이지는 vo.la 대신 가입 페이지 직접 링크(utm). 클릭·가입 수는 vo.la가 아니라 부동산이지 쪽(개발팀) 집계로 받아야 함
+  {name:"부동산이지 회원가입", site:"부동산이지", goal:"회원가입", color:"#f59e0b",
+   short:"https://bdseasy.com/sign-up?utm_source", since:"2026-11-30", oldShort:"https://vo.la/6Dx1tVr (~11/29), https://bit.ly/4AqfPop (11/10)",
+   dest:"https://bdseasy.com/sign-up",
    posts:["2026-11-10"], videos:[],
    clicks:[], byChannel:null, signups:null},
   // 기록 예시 ↓
