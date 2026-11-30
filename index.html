@@ -174,6 +174,7 @@ function drawBlog(){
     rows += `<details class="grpbox"><summary><span>${gr.g}</span><b>${gr.v.toFixed(1)}%</b></summary><table>${subs}</table></details>`;
   });
   document.getElementById("view").innerHTML = `
+    ${BLOG.postsUpdated && BLOG.postsUpdated!==BLOG.updated ? `<div class="sub" style="margin:0 0 10px;color:#b45309">숫자 카드·조회수 추이·유입 경로는 ${md(new Date(BLOG.updated))}까지의 블로그 전체 통계입니다. 아래 글별 조회수는 ${md(new Date(BLOG.postsUpdated))} 기준입니다.</div>` : ""}
     <div class="row kpis">${kpis}</div>
     <div class="row two">
       <div class="card"><h3>조회수 추이 <select onchange="trend=this.value;draw()" style="padding:4px 10px;font-size:13px;margin-left:8px">${[["7d","주간 (최근 7일, 일별)"],["30d","월간 (최근 30일, 일별)"],["3m","3개월 (주별 합계)"],["6m","6개월 (월별 합계)"],["1y","1년 (월별 합계)"]].map(([v,t])=>`<option value="${v}"${trend===v?" selected":""}>${t}</option>`).join("")}</select></h3><div class="chart"><canvas id="c1"></canvas></div></div>
@@ -536,7 +537,7 @@ function draw(){
   badge.style.display = tab==="link" && !LINKS_REAL.length ? "" : "none";
   badge.textContent = "⚠ 예시 화면입니다 — 링크를 data.js에 넣으면 실제 숫자로 바뀝니다";
   document.getElementById("range").style.display = tab==="yt"||tab==="tt" ? "none" : "";
-  document.getElementById("updated").textContent = BLOG.updated;
+  document.getElementById("updated").textContent = BLOG.postsUpdated || BLOG.updated;
   if(tab==="blog") drawBlog(); else if(tab==="link") drawLinks(); else if(tab==="ig") drawIG(); else if(tab==="tt") drawTT(); else drawYT();
 }
 draw();
