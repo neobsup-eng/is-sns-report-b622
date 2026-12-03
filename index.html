@@ -207,7 +207,7 @@ function drawBlog(){
   charts.push(new Chart(document.getElementById("c1"),{type:"line",data:{labels:series.map(p=>p.label),datasets:[
     line("전체 조회수",series.map(p=>p.total),col,true),
     line("이웃이 본 조회",series.map(p=>p.nb),"#94a3b8",false,[5,4])]},options:{maintainAspectRatio:false}}));
-  charts.push(new Chart(document.getElementById("c2"),{type:"doughnut",data:{labels:groups.map(g=>g.g),datasets:[{data:groups.map(g=>g.v),backgroundColor:[col,"#2f5bea","#f59e0b","#e03131","#8b5cf6","#94a3b8"]}]},options:{maintainAspectRatio:false,plugins:{legend:{position:"right"},tooltip:{callbacks:{label:c=>` ${c.label}: ${c.parsed.toFixed(1)}%`}}}}}));
+  charts.push(new Chart(document.getElementById("c2"),{type:"doughnut",data:{labels:groups.map(g=>g.g),datasets:[{data:groups.map(g=>g.v),backgroundColor:[col,"#2f5bea","#f59e0b","#e03131","#8b5cf6","#94a3b8","#0ea5e9","#db2777"]}]},options:{maintainAspectRatio:false,plugins:{legend:{position:"right"},tooltip:{callbacks:{label:c=>` ${c.label}: ${c.parsed.toFixed(1)}%`}}}}}));
 }
 // ===== 링크·가입 전환 (블로그 배너 + 유튜브 설명란에 같이 쓰는 vo.la 짧은 링크 → 신청·가입) =====
 const ymd = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
