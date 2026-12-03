@@ -203,9 +203,10 @@ const YT = {
       published: "2026-12-01 11:45",
       log: [["2026-12-01 17:00",262,null,null,null,null,null,4,null,null],
             ["2026-12-02 17:00",496,null,null,null,null,null,5,null,null],
-            ["2026-12-03 17:00",583,null,null,null,null,null,5,null,null]],
+            ["2026-12-03 17:00",583,null,null,null,null,null,5,null,null],
+            ["2026-12-03 17:23",583,5.9,2900,3.5,98,53,5,null,0]],
       sources: [],
-      note: "조회수·좋아요는 12/03 17:00 공개 페이지 기준 (스튜디오 상세 수치는 확인 후 반영)"
+      note: "조회수·좋아요는 12/03 17:00 공개 페이지 기준, 시청시간·노출·클릭률·평균 시청·구독은 12/03 17:23 스튜디오 확인값"
     },
     "L2bkOI99Usw": {
       published: "2026-11-26 10:00",
