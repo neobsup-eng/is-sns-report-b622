@@ -65,7 +65,7 @@
 <header>
   <div>
     <h1>SNS 성과 대시보드</h1>
-    <div class="sub">네이버 블로그 · 유튜브 · 인스타그램 · 틱톡 · 스레드 · 네이버 클립 | 마지막 업데이트: <span id="updated"></span></div>
+    <div class="sub">유튜브 · 인스타그램 · 틱톡 · 스레드 | 마지막 업데이트: <span id="updated"></span></div>
   </div>
   <div class="sample" id="sampleBadge" style="display:none"></div>
 </header>
@@ -103,8 +103,10 @@ const CFG = {
   clip:{name:"네이버 클립",   color:"#0891b2"},
   link:{name:"링크·가입 전환", color:"#2f5bea"}
 };
-// 주소 끝에 #yt / #ig / #tt / #th / #clip / #link 를 붙이면 그 탭으로 바로 열림 (주간보고 캡처용)
-let tab=CFG[location.hash.slice(1)]?location.hash.slice(1):"blog", days=7, charts=[], trend="30d";
+// 주소 끝에 #yt / #ig / #tt / #th / #link 를 붙이면 그 탭으로 바로 열림 (주간보고 캡처용)
+// 2026-12-07 대표님: 블로그(budongsan-is)·네이버 클립 탭은 뺌 — 블로그는 교육팀 보드(neovoll)에서 봄
+const TABS = ["yt","ig","tt","th","link"];
+let tab=TABS.includes(location.hash.slice(1))?location.hash.slice(1):"yt", days=7, charts=[], trend="30d";
 const fmt = n => Math.round(n).toLocaleString("ko-KR");
 const sgn = n => (n>=0?"+":"")+fmt(n);
 const nv = (x,f) => x==null ? "-" : f(x);  // 스튜디오에서 못 읽고 공개 숫자만 적은 칸(null)은 "-"
@@ -113,7 +115,7 @@ const sum = (a,f) => a.reduce((x,y)=>x+f(y),0);
 const avg = (a,f) => a.length ? sum(a,f)/a.length : 0;
 
 function renderTabs(){
-  document.getElementById("tabs").innerHTML = ["blog","yt","ig","tt","th","clip","link"].map(k=>`<button class="${tab===k?"on":""}" onclick="tab='${k}';draw()">${CFG[k].name}</button>`).join("");
+  document.getElementById("tabs").innerHTML = TABS.map(k=>`<button class="${tab===k?"on":""}" onclick="tab='${k}';draw()">${CFG[k].name}</button>`).join("");
 }
 function delta(cur, prev, prevOk){
   if(!prevOk) return `<div class="na">비교할 이전 기간 없음</div>`;
@@ -628,8 +630,11 @@ function draw(){
   badge.style.display = tab==="link" && !LINKS_REAL.length ? "" : "none";
   badge.textContent = "⚠ 예시 화면입니다 — 링크를 data.js에 넣으면 실제 숫자로 바뀝니다";
   document.getElementById("range").style.display = tab==="yt"||tab==="tt" ? "none" : "";
-  document.getElementById("updated").textContent = BLOG.postsUpdated || BLOG.updated;
-  if(tab==="blog") drawBlog(); else if(tab==="link") drawLinks(); else if(tab==="ig") drawIG(); else if(tab==="tt") drawTT(); else if(tab==="th") drawTH(); else if(tab==="clip") drawCLIP(); else drawYT();
+  // 마지막 업데이트 = 유튜브 확인 시각·인스타·틱톡·스레드 갱신 시각 중 가장 늦은 것
+  document.getElementById("updated").textContent = [
+    ...Object.values(YT.results).map(r=>r.log.length?r.log[r.log.length-1][0]:""),
+    ...["ig","tt","th"].map(k=>(SOCIAL[k]||{}).updated||"")].sort().pop();
+  if(tab==="link") drawLinks(); else if(tab==="ig") drawIG(); else if(tab==="tt") drawTT(); else if(tab==="th") drawTH(); else drawYT();
 }
 draw();
 </script>
